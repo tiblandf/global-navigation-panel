@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Navigation Panel</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;600&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="nav-panel">
+        <!-- Header -->
+        <div class="nav-header">
+            <button class="hamburger-btn" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Main Navigation -->
+        <div class="nav-content">
+            <!-- Home -->
+            <a href="#" class="nav-item active">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+
+            <!-- Actionable Insights -->
+            <a href="#" class="nav-item">
+                <i class="far fa-lightbulb"></i>
+                <span>Actionable Insights</span>
+            </a>
+
+            <!-- Cost & Usage Dashboards Section -->
+            <div class="nav-section">
+                <div class="section-header">Cost & Usage Dashboards</div>
+
+                <!-- Azure -->
+                <div class="nav-group">
+                    <a href="#" class="nav-group-header">
+                        <i class="fas fa-play fa-rotate-270"></i>
+                        <span class="group-label">Azure</span>
+                        <span class="group-value">$100M</span>
+                        <button class="expand-btn" aria-expanded="true"><i class="fas fa-chevron-down toggle-icon"></i></button>
+                    </a>
+                    <div class="nav-group-content expanded">
+                        <a href="#" class="sub-item">
+                            <span>Public Compute</span>
+                            <span class="item-value">$60M</span>
+                        </a>
+                        <a href="#" class="sub-item">
+                            <span>AzSC Compute</span>
+                            <span class="item-value">$40M</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- COSMIC -->
+                <div class="nav-group">
+                    <a href="#" class="nav-group-header">
+                        <i class="far fa-circle-dot"></i>
+                        <span class="group-label">COSMIC</span>
+                        <span class="group-value">$50M</span>
+                    </a>
+                </div>
+
+                <!-- Substrate (Apps) -->
+                <div class="nav-group">
+                    <a href="#" class="nav-group-header">
+                        <i class="fas fa-border-all"></i>
+                        <span class="group-label">Substrate (Apps)</span>
+                        <span class="group-value">$20M</span>
+                        <button class="expand-btn" aria-expanded="true"><i class="fas fa-chevron-down toggle-icon"></i></button>
+                    </a>
+                    <div class="nav-group-content expanded">
+                        <a href="#" class="sub-item">
+                            <span>Transactions</span>
+                            <span class="item-value">$10M</span>
+                        </a>
+                        <a href="#" class="sub-item">
+                            <span>Process Hosting</span>
+                            <span class="item-value">$2M</span>
+                        </a>
+                        <a href="#" class="sub-item">
+                            <span>Networking</span>
+                            <span class="item-value">$2M</span>
+                        </a>
+                        <a href="#" class="sub-item">
+                            <span>SSD Storage</span>
+                            <span class="item-value">$3M</span>
+                        </a>
+                        <a href="#" class="sub-item">
+                            <span>HDD Storage</span>
+                            <span class="item-value">$3M</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Substrate (Platform) -->
+                <div class="nav-group">
+                    <a href="#" class="nav-group-header">
+                        <i class="far fa-copy"></i>
+                        <span class="group-label">Substrate (Platform)</span>
+                        <span class="group-value">$20M</span>
+                        <button class="expand-btn" aria-expanded="true"><i class="fas fa-chevron-down toggle-icon"></i></button>
+                    </a>
+                    <div class="nav-group-content expanded">
+                        <a href="#" class="sub-item">
+                            <span>CPU</span>
+                            <span class="item-value">$10M</span>
+                        </a>
+                        <a href="#" class="sub-item">
+                            <span>Memory</span>
+                            <span class="item-value">$2M</span>
+                        </a>
+                        <a href="#" class="sub-item">
+                            <span>SSD</span>
+                            <span class="item-value">$2M</span>
+                        </a>
+                        <a href="#" class="sub-item">
+                            <span>IO</span>
+                            <span class="item-value">$2M</span>
+                        </a>
+                        <a href="#" class="sub-item">
+                            <span>SSD Storage</span>
+                            <span class="item-value">$2M</span>
+                        </a>
+                        <a href="#" class="sub-item">
+                            <span>HDD Storage</span>
+                            <span class="item-value">$2M</span>
+                        </a>
+                        <a href="#" class="sub-item">
+                            <span>Networking</span>
+                            <span class="item-value">$2M</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Telemetry -->
+                <div class="nav-group">
+                    <a href="#" class="nav-group-header">
+                        <i class="fas fa-signal"></i>
+                        <span class="group-label">Telemetry</span>
+                        <span class="group-value">$10M</span>
+                        <button class="expand-btn" aria-expanded="true"><i class="fas fa-chevron-down toggle-icon"></i></button>
+                    </a>
+                    <div class="nav-group-content expanded">
+                        <a href="#" class="sub-item">
+                            <span>Cosmos</span>
+                            <span class="item-value">$3M</span>
+                        </a>
+                        <a href="#" class="sub-item">
+                            <span>Blueshift</span>
+                            <span class="item-value">$2M</span>
+                        </a>
+                        <a href="#" class="sub-item">
+                            <span>Kusto</span>
+                            <span class="item-value">$1M</span>
+                        </a>
+                        <a href="#" class="sub-item">
+                            <span>Geneva MDS</span>
+                            <span class="item-value">$1M</span>
+                        </a>
+                        <a href="#" class="sub-item">
+                            <span>Geneva MDM</span>
+                            <span class="item-value">$1M</span>
+                        </a>
+                        <a href="#" class="sub-item">
+                            <span>Aria</span>
+                            <span class="item-value">$1M</span>
+                        </a>
+                        <a href="#" class="sub-item">
+                            <span>Passive Monitoring</span>
+                            <span class="item-value">$1M</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tools Section -->
+            <div class="nav-section">
+                <div class="section-header">Tools</div>
+
+                <!-- FinOps -->
+                <div class="nav-group">
+                    <a href="#" class="nav-group-header">
+                        <i class="fas fa-dollar-sign"></i>
+                        <span class="group-label">FinOps</span>
+                        <button class="expand-btn" aria-expanded="true"><i class="fas fa-chevron-down toggle-icon"></i></button>
+                    </a>
+                    <div class="nav-group-content expanded">
+                        <a href="#" class="sub-item">
+                            <span>Submit Budget</span>
+                        </a>
+                        <a href="#" class="sub-item">
+                            <span>Historical Spend</span>
+                        </a>
+                        <a href="#" class="sub-item">
+                            <span>FinOps Wiki</span>
+                        </a>
+                        <a href="#" class="sub-item">
+                            <span>Budget Tracking</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Efficiency Trackers -->
+                <div class="nav-group">
+                    <a href="#" class="nav-group-header">
+                        <i class="fas fa-gauge-high"></i>
+                        <span class="group-label">Efficiency Trackers</span>
+                        <button class="expand-btn" aria-expanded="true"><i class="fas fa-chevron-down toggle-icon"></i></button>
+                    </a>
+                    <div class="nav-group-content expanded">
+                        <div class="sub-section">
+                            <button class="sub-section-toggle" aria-expanded="true">
+                                <span>My Projects</span>
+                                <i class="fas fa-chevron-down toggle-icon"></i>
+                            </button>
+                            <div class="sub-section-content expanded">
+                                <a href="#" class="sub-item nested">
+                                    <span>Virtualized</span>
+                                </a>
+                                <a href="#" class="sub-item nested">
+                                    <span>Baremetal</span>
+                                </a>
+                                <a href="#" class="sub-item nested">
+                                    <span>Big Bets</span>
+                                </a>
+                                <a href="#" class="sub-item nested">
+                                    <span>Inorganic Demand Tracker</span>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="sub-section">
+                            <button class="sub-section-toggle" aria-expanded="true">
+                                <span>All Projects</span>
+                                <i class="fas fa-chevron-down toggle-icon"></i>
+                            </button>
+                            <div class="sub-section-content expanded">
+                                <a href="#" class="sub-item nested">
+                                    <span>Virtualized</span>
+                                </a>
+                                <a href="#" class="sub-item nested">
+                                    <span>Baremetal</span>
+                                </a>
+                                <a href="#" class="sub-item nested">
+                                    <span>Big Bets</span>
+                                </a>
+                                <a href="#" class="sub-item nested">
+                                    <span>Inorganic Demand Tracker</span>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="sub-section">
+                            <a href="#" class="sub-section-link">
+                                <span>Capacity Assessment Report</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- COGS Calculator -->
+                <div class="nav-group">
+                    <a href="#" class="nav-group-header">
+                        <i class="fas fa-calculator"></i>
+                        <span class="group-label">COGS Calculator (Substrate)</span>
+                    </a>
+                </div>
+
+                <!-- Wiki -->
+                <div class="nav-group">
+                    <a href="#" class="nav-group-header">
+                        <i class="fas fa-file-lines"></i>
+                        <span class="group-label">Wiki</span>
+                        <button class="expand-btn" aria-expanded="true"><i class="fas fa-chevron-down toggle-icon"></i></button>
+                    </a>
+                    <div class="nav-group-content expanded">
+                        <a href="#" class="sub-item">
+                            <span>Azure</span>
+                        </a>
+                        <a href="#" class="sub-item">
+                            <span>Budget Manager</span>
+                        </a>
+                        <a href="#" class="sub-item">
+                            <span>COGS Calculator</span>
+                        </a>
+                        <a href="#" class="sub-item">
+                            <span>COSMIC</span>
+                        </a>
+                        <a href="#" class="sub-item">
+                            <span>Efficiency Tracker</span>
+                        </a>
+                        <a href="#" class="sub-item">
+                            <span>Substrate</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Area (placeholder) -->
+    <main class="main-content">
+        <h1>Dashboard Content Area</h1>
+        <p>Select an item from the navigation panel to view content.</p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
